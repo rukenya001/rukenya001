@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+About me,I am an ICT student passionate on networking and databases.
 <!--
 **rukenya001/rukenya001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
